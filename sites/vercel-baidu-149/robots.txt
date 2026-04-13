@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# 重要页面
+Allow: /category/
+Allow: /video/
+Allow: /search
+
+# 限制访问的页面
+Disallow: /user
+Disallow: /login
+Disallow: /register
+
+# 网站地图
+Sitemap: https://bukavideo.com/sitemap.xml
+
+# 爬虫延迟
+Crawl-delay: 1

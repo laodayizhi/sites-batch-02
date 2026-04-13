@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+# 禁止爬取用户相关页面
+Disallow: /login
+Disallow: /register
+Disallow: /profile
+Disallow: /player/
+
+# 允许爬取主要内容页面
+Allow: /
+Allow: /category/
+Allow: /movie/
+
+# 网站地图
+Sitemap: https://example.com/sitemap.xml
+
+# 爬取延迟（毫秒）
+Crawl-delay: 1
